@@ -1,9 +1,9 @@
 ## Documentation
 
 - [Core concepts](Core-Concepts)
-- [Getting started](Getting_Started)
-- [Dis-/advantages compared to traditional VPNs](Dis_Advantages)
-- [Similar projects](Similar_Projects)
+- [Getting started](Getting-Started)
+- [Dis-/advantages compared to traditional VPNs](Dis-Advantages)
+- [Similar projects](Similar-Projects)
 
 ## Some use cases:
 
